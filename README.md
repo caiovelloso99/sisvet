@@ -25,6 +25,16 @@ Edite o `.env`: troque `DJANGO_SECRET_KEY` e escolha o banco (`DB_ENGINE=sqlite`
 
 Acesse `http://localhost:8000/login/`. Para que um usuário veja as telas de tutores, agenda e prontuário, ele precisa de um vínculo com uma clínica (criado em `/admin/`, seção **Vínculos**).
 
+### Dados de demonstração (fictícios)
+
+Para ver o sistema com dados de exemplo, crie um usuário (`createsuperuser`) e rode:
+
+```powershell
+.\.venv\Scripts\python.exe manage.py demo_dados --usuario SEU_USUARIO
+```
+
+O comando cria uma clínica com tutores, pets, agenda do dia, atendimento, exame e vacinas, todos fictícios, e vincula o usuário como dono. Ele não cria senhas e não apaga dados. Cada usuário pode ter apenas uma clínica vinculada, então use um usuário novo para cada demonstração.
+
 ## Testes
 
 ```powershell
